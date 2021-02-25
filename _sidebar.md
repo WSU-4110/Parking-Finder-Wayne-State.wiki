@@ -4,5 +4,9 @@
 * 
 # Sprint Retrospectives
 * 
-# Meeting Minutes
-* [2/13](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/February-13)
+# Meetings
+* [Meeting 1](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/February-13)
+* 
+* 
+* 
+* 
