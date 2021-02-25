@@ -1,11 +1,10 @@
-# Hosted by:
+# Host:
 ***
 
 * Garrett Berger: GarrettBWayneState
 
-# Attended by:
+# Participants:
 ***
-
 
 * Elias Azar: E-Azar
 * Fahim Sahel: Fahim-007
