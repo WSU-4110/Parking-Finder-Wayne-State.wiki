@@ -6,16 +6,18 @@ IOS Mobile Application for finding parking spots on the side of the street at Wa
 
 **Front-end developers**
 
-Elias Azar: E-Azar
-Fahim Sahel: Fahim-007
+* Elias Azar: E-Azar
+
+
+* Fahim Sahel: Fahim-007
 
 
 **Back-end developers**
 
-Trevor Trusty: trevortrusty
+* Trevor Trusty: trevortrusty
 
-Salem Baraka: SalemB-WSU
+* Salem Baraka: SalemB-WSU
 
 ### Full Stack developers
 
-Garrett Berger: GarrettBWayneState
+* Garrett Berger: GarrettBWayneState
