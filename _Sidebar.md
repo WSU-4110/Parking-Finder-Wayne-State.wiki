@@ -1,3 +1,1 @@
-`testing 1`
-`testing 2`
-`testing 3`
+[Home](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki)
