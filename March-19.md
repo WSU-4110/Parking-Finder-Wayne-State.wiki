@@ -1,4 +1,4 @@
-# Scrum 6 Meeting
+# Scrum 8 Meeting
 
 ### Participants:
 * Garrett Berger: GarrettBWayneState
