@@ -8,9 +8,9 @@
 * [Sprint Retrospective 1](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/February-20)
 * [Sprint Retrospective 2](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/March-12)
 # Scrum Meetings 
-* [Meeting 1](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/January-25)
-* [Meeting 2](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/February-13)
-* [Meeting 3](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/February-15)
-* [Meeting 3](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/February-18)
-* [Meeting 4](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/March-03)
+* [Scrum 1](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/January-25)
+* [Scrum 2](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/February-13)
+* [Scrum 3](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/February-15)
+* [Scrum 3](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/February-18)
+* [Scrum 4](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/March-03)
 
