@@ -1,7 +1,7 @@
 # Start Here
 * [Home](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki)
 # Sprint Plans
-*  **[soon to be added]**
+* [Sprint Plan 1](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/February-13)
 # Sprint Retrospectives
 * [Sprint Retrospective 1](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/February-20)
 # Scrum Meetings 
