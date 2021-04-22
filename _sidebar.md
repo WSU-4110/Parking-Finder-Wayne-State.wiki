@@ -13,4 +13,7 @@
 * [Scrum 3](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/February-18)
 * [Scrum 4](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/February-22)
 * [Scrum 5](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/March-06)
+* [Scrum 6](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/March-09)
+* [Scrum 7](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/March-11)
+* [Scrum 8](https://github.com/WSU-4110/Parking-Finder-Wayne-State/wiki/March-31)
 
