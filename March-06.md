@@ -1,4 +1,4 @@
-# Scrum 4 Meeting
+# Scrum 5 Meeting
 
 ### Participants:
 * Garrett Berger: GarrettBWayneState
