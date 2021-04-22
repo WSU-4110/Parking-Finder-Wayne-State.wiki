@@ -1,4 +1,4 @@
-# Scrum 10 Meeting
+# Scrum 9 Meeting
 
 ### Participants:
 * Garrett Berger: GarrettBWayneState
