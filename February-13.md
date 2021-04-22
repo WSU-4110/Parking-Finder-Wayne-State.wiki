@@ -30,16 +30,16 @@
 
 
 # Breakdown
- * FR1: Prompt User with Create Account Message UI 				(Priority 1)
-        * Create view controller (splash screen or dialogue screen)
-	       * Add Label with a message saying to create profile or login before proceeding
-	       * Add button saying, “Click here” 
-	* Add code to the Home page view controller 
-	       * Whenever the view on the home view controller is a touch display view controller with all elements on the prompt UI message.
+* FR1: Prompt User with Create Account Message UI 				(Priority 1)
+	* Create view controller (splash screen or dialogue screen)
+      * Add Label with a message saying to create profile or login before proceeding
+      * Add button saying, “Click here”
+      * Add code to the Home page view controller 
+  * Whenever the view on the home view controller is a touch display view controller with all elements on the prompt UI message.
 
  * FR2: Navigate Button to Authentication Page				(Priority 1)
-        * Add code to “Create Account” button view controller
-	       * Code should navigate the user to create a profile page
+      * Add code to “Create Account” button view controller
+      * Code should navigate the user to create a profile page
 
  * FR3: Home Page User Form Submit Button				(Priority 1&2&3)
 	* Once a user is set up in firebase and is online
@@ -56,13 +56,13 @@
 	* Write code saying user is online on (one of the file)?
 
  * FR7: Add User Account to the system.				(Priority 1)
-        * Create authentication user-sign on firebase 
+      * Create authentication user-sign on firebase 
 	* Setup table in authentication on firebase for users, then smaller table for a user with their username and user password
 
  * FR9: Prompt User with Login to Account Message UI			(Priority 2)
-        * Create view controller
-	      * Add Label with a message saying to login to an account
-	      * Add button saying, “login” 
+      * Create view controller
+	  * Add Label with a message saying to login to an account
+	  * Add button saying, “login” 
 	* Add code to the Home page view controller 
-	      * User has created an account now needs to log in 
+	  * User has created an account now needs to log in 
 	* Whenever the view on the home view controller is touched
