@@ -34,11 +34,6 @@
  * Fahim – FR14/FR16/FR18
  * Salem - FR14/FR16/FR18
 
-### Waiting:
- * Update GitHub page
-     * fix issue behind/ahead main
-     * update wiki
-
 # Breakdown
  * FR8: User Account Remember Me			(Priority 2 or 3)
      * Similar to FR6, however, currently not functioning properly
